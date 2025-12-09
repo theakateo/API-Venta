@@ -1,0 +1,985 @@
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\appsettings.Development.json
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\appsettings.json
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.staticwebassets.endpoints.json
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.exe
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.deps.json
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.runtimeconfig.json
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.pdb
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.csproj.AssemblyReference.cache
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.AssemblyInfoInputs.cache
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.AssemblyInfo.cs
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.csproj.CoreCompileInputs.cache
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.MvcApplicationPartsAssemblyInfo.cs
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.MvcApplicationPartsAssemblyInfo.cache
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\scopedcss\bundle\PuntoVenta.API.styles.css
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\staticwebassets.build.json
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\staticwebassets.development.json
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVen.BCF2FDBA.Up2Date
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\refint\PuntoVenta.API.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.pdb
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.genruntimeconfig.cache
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\ref\PuntoVenta.API.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Azure.Core.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Azure.Identity.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Humanizer.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.CodeDom.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Tecnologias y Desarollo Web\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.staticwebassets.endpoints.json
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\appsettings.json
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.exe
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.deps.json
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.runtimeconfig.json
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.pdb
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Humanizer.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.csproj.AssemblyReference.cache
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.AssemblyInfo.cs
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\scopedcss\bundle\PuntoVenta.API.styles.css
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVen.BCF2FDBA.Up2Date
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\refint\PuntoVenta.API.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.pdb
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.genruntimeconfig.cache
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\ref\PuntoVenta.API.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.staticwebassets.endpoints.json
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\appsettings.json
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.exe
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.deps.json
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.runtimeconfig.json
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.pdb
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Humanizer.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.csproj.AssemblyReference.cache
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.AssemblyInfoInputs.cache
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.AssemblyInfo.cs
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.csproj.CoreCompileInputs.cache
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\scopedcss\bundle\PuntoVenta.API.styles.css
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVen.BCF2FDBA.Up2Date
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\refint\PuntoVenta.API.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.pdb
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.genruntimeconfig.cache
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\ref\PuntoVenta.API.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\appsettings.json
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.staticwebassets.endpoints.json
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.exe
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.deps.json
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.runtimeconfig.json
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.pdb
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Humanizer.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.csproj.AssemblyReference.cache
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.AssemblyInfoInputs.cache
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.AssemblyInfo.cs
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.csproj.CoreCompileInputs.cache
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\scopedcss\bundle\PuntoVenta.API.styles.css
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVen.BCF2FDBA.Up2Date
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\refint\PuntoVenta.API.dll
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.pdb
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.genruntimeconfig.cache
+C:\Users\diego\OneDrive - UNIVERSIDAD TÉCNICA DE AMBATO\Sexto Semestre\Desarollo Web\Segundo Parcial\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\ref\PuntoVenta.API.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.staticwebassets.endpoints.json
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\appsettings.json
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.exe
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.deps.json
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.runtimeconfig.json
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.pdb
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Humanizer.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.csproj.AssemblyReference.cache
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.AssemblyInfo.cs
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\scopedcss\bundle\PuntoVenta.API.styles.css
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVen.BCF2FDBA.Up2Date
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\refint\PuntoVenta.API.dll
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.pdb
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.genruntimeconfig.cache
+C:\Users\Lenovo\Downloads\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\ref\PuntoVenta.API.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\appsettings.json
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.staticwebassets.endpoints.json
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.exe
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.deps.json
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.runtimeconfig.json
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.pdb
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Humanizer.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.csproj.AssemblyReference.cache
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.AssemblyInfoInputs.cache
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.AssemblyInfo.cs
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.csproj.CoreCompileInputs.cache
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\scopedcss\bundle\PuntoVenta.API.styles.css
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVen.BCF2FDBA.Up2Date
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\refint\PuntoVenta.API.dll
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.pdb
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.genruntimeconfig.cache
+C:\Users\JOSUE\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\ref\PuntoVenta.API.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.staticwebassets.endpoints.json
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\appsettings.json
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.exe
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.deps.json
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.runtimeconfig.json
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\PuntoVenta.API.pdb
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Azure.Core.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Azure.Identity.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Humanizer.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Drawing.Common.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Memory.Data.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Runtime.Caching.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Security.Permissions.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\System.Windows.Extensions.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.csproj.AssemblyReference.cache
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.AssemblyInfoInputs.cache
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.AssemblyInfo.cs
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.csproj.CoreCompileInputs.cache
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\scopedcss\bundle\PuntoVenta.API.styles.css
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVen.BCF2FDBA.Up2Date
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\refint\PuntoVenta.API.dll
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.pdb
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\PuntoVenta.API.genruntimeconfig.cache
+C:\Users\diego\Desktop\PuntoVenta(Web)\PuntoVenta.API\obj\Debug\net8.0\ref\PuntoVenta.API.dll

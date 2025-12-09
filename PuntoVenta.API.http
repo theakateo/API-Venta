@@ -1,0 +1,6 @@
+@PuntoVenta.API_HostAddress = http://localhost:5169
+
+GET {{PuntoVenta.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
