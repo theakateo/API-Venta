@@ -1,0 +1,31 @@
+# ================================
+#   ETAPA 1 — BUILD
+# ================================
+FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build
+WORKDIR /src
+
+# Copiar todo el código del proyecto
+COPY . .
+
+# Restaurar dependencias
+RUN dotnet restore
+
+# Publicar en modo Release
+RUN dotnet publish -c Release -o /app/publish
+
+
+# ================================
+#   ETAPA 2 — RUNTIME
+# ================================
+FROM mcr.microsoft.com/dotnet/aspnet:8.0 AS final
+WORKDIR /app
+
+# Copiar archivos publicados desde la etapa de build
+COPY --from=build /app/publish .
+
+# Render/Railway usa este puerto por defecto (8080)
+ENV ASPNETCORE_URLS=http://+:8080
+EXPOSE 8080
+
+# Ejecutar la API
+ENTRYPOINT ["dotnet", "PuntoVenta.API.dll"]
